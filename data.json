@@ -104,6 +104,11 @@
       "id": 68459274,
       "login": "Username20101",
       "name": "mari/peep"
+    },
+    {
+      "id": 365059082,
+      "login": "matilovesneru",
+      "name": "matilovesneru"
     }
   ],
   "groups": [
@@ -160,6 +165,50 @@
     }
   ],
   "singers": [
+    {
+      "id": 1484228093,
+      "avatarUrl": "main/image.bmp",
+      "repositoryName": "AkitaNeru",
+      "repoUrl": "matilovesneru/akitaneru",
+      "declaredGroupUrls": [],
+      "name": "Akita Neru",
+      "siteUrl": "",
+      "details": {
+        "en": {
+          "description": "Akita Neru is a popular fan-made VOCALOID derivative character (known as a Boukaloid or Fanloid) created by artist Smith Hioka in November 2007.",
+          "generalInfo": [
+            "Gender: Femenine",
+            "Height: 150 cm",
+            "Weight: 38 kg",
+            "Age: 17"
+          ],
+          "termsOfUse": []
+        }
+      },
+      "creatorId": 365059082,
+      "updatedAt": "2026-12-05T03:01:27.000Z",
+      "createdAt": "2026-12-05T02:39:13Z",
+      "stars": 0,
+      "voicebanks": [
+        {
+          "type": "utau",
+          "languages": [
+            "en",
+            "ja"
+          ],
+          "sampleUrls": [],
+          "url": "voicebank/Akita.Neru.VCV.zip",
+          "name": "First test bank",
+          "description": {
+            "en": "Made with Hatsune Miku Voicebank for base. NOTE: Read readme.txt file of voicebank, it uses Miku voice files"
+          }
+        }
+      ],
+      "tags": [],
+      "videoUrls": [],
+      "imageUrls": [],
+      "groups": []
+    },
     {
       "id": 1469035676,
       "avatarUrl": "main/momo.png",
