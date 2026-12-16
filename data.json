@@ -196,7 +196,7 @@
         }
       },
       "creatorId": 128017950,
-      "updatedAt": "2026-12-16T06:44:25.000Z",
+      "updatedAt": "2026-12-16T09:47:48.000Z",
       "createdAt": "2026-12-15T21:50:44Z",
       "stars": 2,
       "voicebanks": [
@@ -204,7 +204,6 @@
           "type": "diffsinger",
           "languages": [
             "en",
-            "es",
             "fr",
             "ja",
             "ko",
@@ -213,7 +212,11 @@
             "zh"
           ],
           "sampleUrls": [
-            "v100/majo-standard-ja-xlswav_Track1.wav"
+            "v100/majo-dynamic-ja-xls.wav",
+            "v100/majo-languid-ja-xls.wav",
+            "v100/majo-mellow-ja-xls.wav",
+            "v100/majo-standard-ja-xls.wav",
+            "v100/majo-vivid-ja-xls.wav"
           ],
           "url": "v100/S_01-Majo_v100.zip",
           "name": "Diffsinger Voicebank",
