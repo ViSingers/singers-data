@@ -166,6 +166,122 @@
   ],
   "singers": [
     {
+      "id": 1498403272,
+      "avatarUrl": "main/postermajo.png",
+      "repositoryName": "Majo",
+      "repoUrl": "xhr0me/majo",
+      "declaredGroupUrls": [],
+      "name": "Majo",
+      "siteUrl": "",
+      "details": {
+        "en": {
+          "description": "Must be downloaded #S_00-CORE for the #SOUND voicebanks to function. Pay close attention to the versions of both the core and the voicebank when downloading.\nA female virtual singer with a vivid voice. Diverse vocal modes make it possible to achieve different emotions in eight different languages!\nNative language: Russian\nFeatures 5 different vocal modes:\n- Standard, Dynamic, Vivid, Languid, Mellow.",
+          "generalInfo": [
+            "Gender: Female",
+            "Height: 170cm",
+            "Weight: 60kg",
+            "Age: 21"
+          ],
+          "termsOfUse": []
+        },
+        "ru": {
+          "description": "Для работы голосовых банков #SOUND необходимо скачать #S_00-CORE. При загрузке обращайте особое внимание на версии — как самого ядра (core), так и голосового банка.\nВиртуальная певица со звонким голосом. Разнообразные вокальные режимы позволяют передавать различные эмоции на восьми разных языках!\nРодной язык: русский\nПредусмотрено 5 различных вокальных режимов:\n- Standard (Стандартный), Dynamic (Динамичный), Vivid (Яркий), Languid (Томный), Mellow (Мягкий).",
+          "generalInfo": [
+            "Пол: Женский",
+            "Рост: 170см",
+            "Вес: 60кг",
+            "Возраст: 21"
+          ],
+          "termsOfUse": []
+        }
+      },
+      "creatorId": 128017950,
+      "updatedAt": "2026-12-16T06:44:25.000Z",
+      "createdAt": "2026-12-15T21:50:44Z",
+      "stars": 2,
+      "voicebanks": [
+        {
+          "type": "diffsinger",
+          "languages": [
+            "en",
+            "es",
+            "fr",
+            "ja",
+            "ko",
+            "pt",
+            "ru",
+            "zh"
+          ],
+          "sampleUrls": [
+            "v100/majo-standard-ja-xlswav_Track1.wav"
+          ],
+          "url": "v100/S_01-Majo_v100.zip",
+          "name": "Diffsinger Voicebank",
+          "description": {
+            "en": "Diffsinger"
+          }
+        }
+      ],
+      "tags": [
+        {
+          "name": "feminine-voice"
+        }
+      ],
+      "videoUrls": [
+        "TcgImRD-_ss"
+      ],
+      "imageUrls": [
+        "main/gallery/majo poster release5.png",
+        "main/gallery/mjsplshrt.png"
+      ],
+      "groups": []
+    },
+    {
+      "id": 1498353170,
+      "avatarUrl": "main/postershs.png",
+      "repositoryName": "-S_00-CORE",
+      "repoUrl": "xhr0me/-s_00-core",
+      "declaredGroupUrls": [],
+      "name": "#S_00-CORE",
+      "siteUrl": "",
+      "details": {
+        "en": {
+          "description": "",
+          "generalInfo": [],
+          "termsOfUse": []
+        }
+      },
+      "creatorId": 128017950,
+      "updatedAt": "2026-12-16T06:45:20.000Z",
+      "createdAt": "2026-12-15T20:56:13Z",
+      "stars": 1,
+      "voicebanks": [
+        {
+          "type": "diffsinger",
+          "languages": [
+            "en",
+            "es",
+            "fr",
+            "ja",
+            "ko",
+            "pt",
+            "ru",
+            "zh"
+          ],
+          "sampleUrls": [],
+          "url": "%23S-core_v100/S_00-CORE-v100.zip",
+          "name": "Diffsinger Voicebank",
+          "description": {
+            "en": "Diffsinger"
+          }
+        }
+      ],
+      "tags": [],
+      "videoUrls": [],
+      "imageUrls": [],
+      "groups": []
+    },
+    {
       "id": 1484228093,
       "avatarUrl": "main/image.bmp",
       "repositoryName": "AkitaNeru",
